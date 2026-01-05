@@ -1,0 +1,13 @@
+project:
+  name: petclinic
+  repo: https://github.com/spring-projects/spring-petclinic.git
+  image: petclinic:1.0
+  container: petclinic-app
+  port: 8080
+
+stages:
+  - name: preflight
+  - name: clone_code
+  - name: docker_build
+  - name: manual_approval
+  - name: docker_run

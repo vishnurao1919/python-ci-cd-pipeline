@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# Pipeline runtime
+pipeline_state.json
+workdir/
+
+# OS
+.DS_Store
+Thumbs.db
